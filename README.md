@@ -1,5 +1,7 @@
 # donchian-breakout-bot
 
+[Portfolio](https://mouhamadou-dji.github.io/reapfx-landing/) · [Rate card](https://mouhamadou-dji.github.io/reapfx-landing/#rates) · [Contact](https://mouhamadou-dji.github.io/reapfx-landing/#contact)
+
 Directional momentum bot for Bybit linear perpetuals — trades 1H Donchian channel breakouts on BTC, ETH, and SOL.
 
 **Design law: react · limit · exit.** No discretion, no manual overrides once running.
